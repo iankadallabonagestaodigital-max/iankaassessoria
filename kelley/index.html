@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Nossa nova fase · Kelley Biason</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Poppins:wght@400;500;600&display=swap">
+<style>
+/* Layout: página única de proposta. Cabeçalho marsala, resumo em fichas, 12 seções expansíveis numeradas e um bloco final de aprovação. */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --ink:#6b0a2a; --muted:#93566a; --line:#efdde1; color-scheme:light;
+  --brand:#820526; --brand-ink:#fdf3ee; --rose:#c98a98; --rose-soft:#f3dfe3; --ok:#2f7a4f; --ok-soft:#dff0e5;
+  --display:'Lora',Georgia,serif; --body:'Poppins',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{background:#fff}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.6;margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-bottom:56px}
+.wrap{max-width:820px;margin:0 auto}
+header{margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px)));padding:calc(env(safe-area-inset-top,0px) + 40px) max(16px,env(safe-area-inset-left,0px)) 48px;background:var(--brand);color:#fff}
+header .in{max-width:820px;margin:0 auto}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#f0c6d0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(32px,7vw,48px);line-height:1.15;margin:6px 0 4px;text-wrap:balance}
+header p{margin:0;color:#f6dde3;max-width:54ch}
+header h1{color:#fff}
+.cta{display:inline-block;margin-top:22px;background:#fff;color:var(--brand);text-decoration:none;font-weight:600;border-radius:999px;padding:10px 22px}
+.cta:focus-visible{outline:2px solid #fff;outline-offset:3px}
+h2{font-family:var(--display);font-size:21px;margin:30px 0 10px;color:var(--brand)}
+.intro{background:var(--rose-soft);border:0;border-radius:12px;padding:16px;margin-top:20px}
+.intro p{margin:0 0 8px}.intro p:last-child{margin:0}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:22px 0 10px;flex-wrap:wrap}
+.bar h2{margin:0}
+button{font:inherit;font-weight:500;border-radius:8px;padding:8px 14px;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+button.p{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+details.sec{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+details.sec summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;gap:14px;align-items:center}
+details.sec summary::-webkit-details-marker{display:none}
+details.sec summary::after{content:'+';margin-left:auto;font-size:22px;color:var(--muted)}
+details.sec[open] summary::after{content:'\2212'}
+.sn{flex:none;width:40px;height:40px;border-radius:10px;background:var(--rose-soft);display:grid;place-items:center;font-family:var(--display);font-weight:600;color:var(--brand)}
+.st b{display:block;font-weight:600;line-height:1.3}.st span{color:var(--muted);font-size:13px}
+.sb{padding:0 16px 16px 70px}
+.sb h4{margin:16px 0 4px;font-size:14px;font-weight:600}
+.sb p{margin:0 0 8px;color:var(--ink);font-size:14px}
+.sb ul,.sb ol{margin:4px 0 8px;padding-left:20px;font-size:14px}.sb li{margin-bottom:2px}
+.goal{background:var(--rose-soft);border-radius:8px;padding:8px 12px;font-size:13px;margin:8px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chips span{background:var(--rose-soft);border-radius:999px;padding:3px 12px;font-size:13px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin:8px 0}
+table{border-collapse:collapse;width:100%;min-width:420px}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:14px}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:500}
+.ck{display:flex;gap:10px;align-items:flex-start;padding:6px 0;font-size:14px}
+.ck input{width:18px;height:18px;margin-top:3px;flex:none;accent-color:var(--brand)}
+textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;width:100%}
+.note{background:var(--ok-soft);color:var(--ok);border-radius:8px;padding:8px 12px;font-size:14px;margin-top:10px}
+.warn{background:var(--rose-soft);border-radius:8px;padding:8px 12px;font-size:14px}
+.final{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 16px 18px}
+.final h3{font-family:var(--display);margin:0 0 4px;font-size:19px}
+.close{font-family:var(--display);font-size:18px;line-height:1.5;margin:26px 0 0;text-wrap:balance}
+@media (max-width:520px){.sb{padding-left:16px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.band{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)));padding:44px max(16px,env(safe-area-inset-left,0px))}
+.band .in{max-width:820px;margin:0 auto}
+.band.m{background:var(--brand);color:#fff}
+.band .final{color:var(--ink)}
+.band.d{background:#5a031b;color:#fdf3ee;text-align:center;padding-block:34px}
+.band.r{background:var(--rose-soft)}
+.lbl{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.quote{font-family:var(--display);font-size:clamp(22px,4.6vw,30px);line-height:1.35;text-wrap:balance;margin:8px 0 0}
+.band h2{margin-top:0}.band.m h2{color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px}
+.stat{border-left:3px solid var(--brand);padding:2px 0 2px 14px}
+.stat b{display:block;font-family:var(--display);font-size:34px;line-height:1.1;color:var(--brand)}
+.stat span{font-size:13px;color:var(--muted)}
+.band.d p{margin:0;opacity:.9;font-size:14px}.band.d b{font-family:var(--display);font-size:18px;font-weight:600;display:block;margin-bottom:4px}
+
+.lg{display:flex;flex-wrap:wrap;gap:6px 16px;margin:8px 0 10px;font-size:13px}
+.lg .k{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px}
+.k.r{background:var(--brand);color:#fff}.k.c{background:var(--rose);color:#fff}.k.t{background:#fff;color:var(--brand);border:2px solid var(--brand)}.k.d{background:var(--rose-soft);color:var(--ink)}
+.wk{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.dy{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.dn{background:var(--brand);color:#fff;font-family:var(--display);font-weight:600;padding:8px 12px}
+.dl{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:10px 12px 2px}
+.dt{padding:0 12px;font-size:13px;line-height:1.4;min-height:54px}
+.pb{margin:2px 12px 12px;border-radius:8px;padding:6px 10px;font-size:13px;font-weight:600;line-height:1.35}
+
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.ch{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:center;font-weight:600;padding:4px 0}
+.cd{border:1px solid var(--line);border-radius:8px;min-height:74px;padding:5px;display:flex;flex-direction:column;gap:4px;background:#fff}
+.cd.off{border-color:transparent;background:transparent}
+.cd.pre{opacity:.45}
+.cd b{font-family:var(--display);font-size:14px}
+.ev{border-radius:5px;padding:2px 4px;font-size:10.5px;line-height:1.25;font-weight:600;overflow-wrap:anywhere}
+@media (max-width:520px){.cd{min-height:52px;padding:3px}.ev{height:8px;padding:0}.ev span{display:none}}
+</style></head><body>
+
+<header><div class="in">
+  <div class="eyebrow">Ianka Assessora Digital</div>
+  <h1>Nossa nova fase</h1>
+  <p>Kelley Biason · Dezembro de 2026</p>
+  <a class="cta" href="#plano">Ler o planejamento</a>
+</div></header>
+
+<section class="band"><div class="in">
+  <div class="lbl" style="color:var(--brand)">Em resumo, por semana</div>
+  <div class="stats" style="margin-top:14px">
+    <div class="stat"><b>2</b><span>Reels no feed</span></div>
+    <div class="stat"><b>1</b><span>Carrossel de valor</span></div>
+    <div class="stat"><b>2</b><span>Reels de teste</span></div>
+    <div class="stat"><b>Natural</b><span>Stories, sem sequência fixa</span></div>
+  </div>
+</div></section>
+
+<section class="band m"><div class="in">
+  <div class="lbl">Nosso ponto de partida</div>
+  <p class="quote">Mais do que produzir conteúdos, queremos transformar sua presença digital em uma ferramenta estratégica para o seu negócio.</p>
+</div></section>
+
+<div class="wrap">
+  <div class="bar" id="plano" style="margin-top:40px"><h2>O planejamento</h2><button id="tg">Abrir tudo</button></div>
+  <p style="margin:0 0 14px;color:var(--muted)">Depois de ouvir todas as ideias que você compartilhou, esse novo movimento faz muito sentido para o seu momento. Leia no seu ritmo, no final você me diz o que aprova.</p>
+  <main id="app"></main>
+</div>
+
+<section class="band m" style="margin-top:44px"><div class="in">
+  <div class="lbl">Última etapa</div>
+  <h2 style="font-size:28px;margin:6px 0 16px">Sua resposta</h2>
+  <div id="fin"></div>
+</div></section>
+
+<footer class="band d"><div class="in">
+  <b>Vamos construir essa nova fase juntas?</b>
+  <p>Mais organização, mais conexão, mais intencionalidade e novas oportunidades de crescimento.</p>
+</div></footer>
+
+<script>
+const el=(tag,props,...kids)=>{const e=document.createElement(tag);
+  for(const k in (props||{})){const v=props[k];if(k==='class')e.className=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else if(v===true)e.setAttribute(k,'');else if(v!==false&&v!=null)e.setAttribute(k,v);}
+  for(const c of kids.flat(2)){if(c==null||c===false)continue;e.append(c.nodeType?c:document.createTextNode(c));}return e;};
+const ul=a=>el('ul',null,a.map(x=>el('li',null,x)));
+const ol=a=>el('ol',null,a.map(x=>el('li',null,x)));
+const chips=a=>el('div',{class:'chips'},a.map(x=>el('span',null,x)));
+const goal=t=>el('div',{class:'goal'},el('b',null,'Objetivo: '),t);
+const tbl=(h,rows)=>el('div',{class:'tbl'},el('table',null,el('thead',null,el('tr',null,h.map(x=>el('th',null,x)))),el('tbody',null,rows.map(r=>el('tr',null,r.map(c=>el('td',null,c)))))));
+const h4=t=>el('h4',null,t), p=t=>el('p',null,t);
+
+const WK=[
+ ['Segunda','07h16 Café com a Dire · Noite: reunião de unidade','Reel de teste · Vendas','t'],
+ ['Terça','19h16 Entre Mulheres Decididas','Divulgação nos Stories','d'],
+ ['Quarta','Rotina e acompanhamento das consultoras','Reel · Universo Mary Kay','r'],
+ ['Quinta','Stories naturais','Carrossel de valor','c'],
+ ['Sexta','Rotina pessoal e profissional','Reel · Kelley na prática','r'],
+ ['Sábado','Publicações espontâneas','Reel de teste · Beleza','t'],
+ ['Domingo','18h16 Live quinzenal','Divulgação nas semanas de live','d']];
+function weekCal(){
+  const T={1:['Teste','Reel de teste · Vendas','t'],2:['Divulgação','Divulgação nos Stories','d'],3:['Reel','Reel · Universo Mary Kay','r'],4:['Carrossel','Carrossel de valor','c'],5:['Reel','Reel · Kelley na prática','r'],6:['Teste','Reel de teste · Beleza','t'],0:['Divulgação','Divulgação nas semanas de live','d']};
+  const leg=el('div',{class:'lg'},[['r','Reel no feed'],['c','Carrossel'],['t','Reel de teste'],['d','Divulgação']].map(x=>el('span',null,el('i',{class:'k '+x[0]}),x[1])));
+  const g=el('div',{class:'cal'});
+  ['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'].forEach(n=>g.append(el('div',{class:'ch'},n)));
+  const off=(new Date(2026,11,1).getDay()+6)%7;
+  for(let i=0;i<off;i++)g.append(el('div',{class:'cd off'}));
+  for(let d=1;d<=31;d++){
+    const wd=new Date(2026,11,d).getDay(),pre=d<7,nat=d===25,t=T[wd];
+    const c=el('div',{class:'cd'+(pre?' pre':'')},el('b',null,String(d)));
+    if(nat)c.append(el('div',{class:'ev k d',title:'Natal'},el('span',null,'Natal')));
+    else if(!pre)c.append(el('div',{class:'ev k '+t[2],title:t[1]},el('span',null,t[0])));
+    g.append(c);
+  }
+  return el('div',null,el('h4',null,'Como dezembro ficaria'),leg,g,
+    el('p',{style:'margin-top:8px'},'Exemplo com início em 7/12. A data de início e os ajustes de Natal e fim de ano combinamos juntas. As lives quinzenais acontecem aos domingos, nas datas que você já tem.'),
+    el('h4',null,'Dia a dia'),
+    tbl(['Dia','Seus projetos e ações','Conteúdos da assessoria'],WK.map(d=>[d[0],d[1],d[2]])));
+}
+const SECTIONS=[
+ ['01','Uma nova fase no digital','Por que esse movimento faz sentido agora.',()=>[
+   p('Você já tem experiência, conhecimento, facilidade de comunicação e projetos que podem fazer seu perfil crescer. A proposta é conectar tudo isso: conteúdos, encontros, lives e publicações espontâneas trabalhando juntos.'),
+   h4('Nossos objetivos'),
+   chips(['Atrair novos seguidores qualificados','Captar novas consultoras','Aumentar as oportunidades de vendas','Fortalecer sua autoridade como Diretora Sênior','Construir uma comunidade de mulheres','Mais conexão com a sua marca pessoal']),
+   p('Mais do que produzir conteúdos, queremos transformar sua presença digital em uma ferramenta estratégica para o seu negócio.')]],
+ ['02','Reajuste das nossas entregas','O que muda na distribuição dos conteúdos.',()=>[
+   p('Considerando seus novos projetos e sua facilidade com vídeo, proponho uma nova distribuição:'),
+   tbl(['Formato','Antes','Nova proposta'],[['Reels no feed','1','2'],['Carrosséis','2','1'],['Reels de teste','2','2'],['Stories','Sequência semanal','Direcionamento natural']]),
+   p('Mantemos as três publicações principais e os dois Reels de teste por semana. A sequência obrigatória de Stories dá lugar a um direcionamento mais natural, e esse trabalho vai para a estratégia dos vídeos e para o aproveitamento dos seus projetos. Assim exploramos melhor sua comunicação sem aumentar a quantidade de publicações contratadas.')]],
+ ['03','Como serão os conteúdos semanais','Reel 01, Carrossel e Reel 02.',()=>[
+   h4('Reel 01 · Universo Mary Kay'),
+   p('O negócio acontecendo na prática: suas consultoras, histórias, experiências, treinamentos e bastidores. Também em colaboração, para as consultoras compartilharem com o público delas.'),
+   p('Cada história abre com um gancho: o motivo humano que levou a consultora a começar (veja Ganchos estratégicos).'),
+   el('div',{class:'warn'},el('b',null,'Exemplo: '),'"Ela queria mais tempo com o filho." E foi por isso que ela se tornou consultora Mary Kay: queria ver o filho crescer. A história mostra o motivo que a fez começar, e é isso que faz outras mulheres se identificarem.'),
+   ul(['"Ela queria mais tempo com o filho." O motivo que a fez começar','"Ela trabalhava o mês inteiro e o dinheiro nunca sobrava." O que mudou?','"Ela jurava que não levava jeito para vender." O que ela descobriu?','"Ela quase desistiu na primeira semana." O que a fez continuar?']),
+   goal('gerar identificação, confiança e interesse pela oportunidade de empreender com você.'),
+   h4('Carrossel · Conteúdo de valor'),
+   p('Assuntos variados conforme os objetivos da semana, campanhas comerciais e temas dos seus encontros.'),
+   ul(['5 dicas para sua maquiagem durar durante as festas de fim de ano','Como escolher um presente de Natal para diferentes estilos de mulheres','3 maneiras de oferecer um produto sem pressionar a cliente','Aprendizados do nosso último Entre Mulheres Decididas']),
+   goal('ensinar, despertar interesse pelos produtos e fortalecer sua autoridade.'),
+   h4('Reel 02 · Kelley na prática'),
+   p('Sua experiência, seus conhecimentos e sua personalidade em vídeo.'),
+   ul(['Tutorial de maquiagem para o Natal','Como ajudo uma cliente indecisa a escolher um produto','Uma coisa que aprendi nesses anos trabalhando com vendas','Um ensinamento importante da nossa última live']),
+   goal('fortalecer seu posicionamento, gerar conexão e criar oportunidades comerciais.'),
+   p('Os formatos são flexíveis: ajustamos os assuntos conforme os acontecimentos e as necessidades de cada semana.')]],
+ ['04','Reels de teste mais estratégicos','Vídeos pensados para conquistar seguidores.',()=>[
+   p('O Reel de teste existe para uma coisa: fazer a pessoa começar a seguir você. Ele entrega um ensinamento interessante e dá um motivo real para ela querer acompanhar seu perfil, seja por buscar uma renda extra, seja por ver em você uma autoridade no assunto. Começamos com duas linhas:'),
+   tbl(['','Reel de teste 01','Reel de teste 02'],[['Assunto','Vendas e empreendedorismo','Beleza e maquiagem'],['Quem atrai','Potenciais consultoras','Potenciais consumidoras'],['Por que seguir','Quem busca uma renda extra e quer aprender a vender','Quem quer aprender com quem entende de beleza e vê você como referência']]),
+   h4('Exemplos do Reel de teste 01 · renda extra'),
+   el('div',{class:'warn'},el('b',null,'Gancho: '),'Você trabalha o mês inteiro e ainda fecha no aperto?',el('br'),el('br'),el('b',null,'Conteúdo: '),'Uma renda extra não começa com loja nem com investimento alto. Começa com as pessoas que já te conhecem, no seu ritmo. Mostre como é esse primeiro passo na prática.'),
+   el('div',{class:'warn',style:'margin-top:8px'},el('b',null,'Gancho: '),'Seu salário sozinho não deveria ser o seu único plano.',el('br'),el('br'),el('b',null,'Conteúdo: '),'Falar da insegurança de depender de uma só renda e de como ter outra porta aberta traz tranquilidade, sem largar o que você já tem.'),
+   el('div',{class:'warn',style:'margin-top:8px'},el('b',null,'Gancho: '),'Ninguém começa sabendo vender. Eu também não sabia.',el('br'),el('br'),el('b',null,'Conteúdo: '),'Contar o começo, o medo de oferecer e o que mudou quando ela entendeu que vender é ajudar a pessoa a escolher.'),
+   h4('Exemplos do Reel de teste 02 · beleza e autoridade'),
+   el('div',{class:'warn'},el('b',null,'Gancho: '),'Sua maquiagem derrete em duas horas? O erro está antes da base.',el('br'),el('br'),el('b',null,'Conteúdo: '),'O problema quase nunca é a base, é o preparo da pele. Ensine o passo a passo: hidratar, usar pouco produto e fixar no final.'),
+   el('div',{class:'warn',style:'margin-top:8px'},el('b',null,'Gancho: '),'Pare de passar corretivo desse jeito. Ele está marcando suas olheiras.',el('br'),el('br'),el('b',null,'Conteúdo: '),'Mostrar a quantidade certa, o tempo de espera e o esfumado com batidinhas, ao vivo, no rosto dela.'),
+   p('Esses vídeos reaproveitam materiais que você já produz, sem gravações exclusivas para os Reels de teste.')]],
+ ['00','Ganchos estratégicos','Histórias que fazem a pessoa querer continuar assistindo.',()=>[
+   p('Um bom gancho abre uma curiosidade logo no início e só fecha no final. Em vez de explicar o que a pessoa faz, começamos pela dor ou pelo desejo dela. Quem busca uma renda extra para na hora, porque se reconhece.'),
+   h4('Exemplo: a história de uma consultora'),
+   el('div',{class:'warn'},el('b',null,'Gancho: '),'Ela só queria mais tempo com o filho.',el('br'),el('br'),el('b',null,'Virada: '),'E foi por isso que ela se tornou consultora Mary Kay: queria ver o filho crescer.',el('br'),el('br'),el('b',null,'Fecho: '),'como o negócio deu a ela esse tempo.'),
+   p('Isso atrai pessoas porque muitas mulheres têm o mesmo desejo. Elas não escolhem pelo produto, escolhem pelo motivo.'),
+   h4('Ganchos que tocam na dor'),
+   tbl(['A dor que toca','Gancho'],[['Dinheiro que não sobra','Ela trabalhava o mês inteiro e o dinheiro ainda acabava antes do mês.'],['Depender de uma só renda','Seu salário não deveria ser o seu único plano.'],['Tempo com a família','Ela queria mais tempo com o filho.'],['Rotina que pesa','Ela já chorava no domingo à noite só de pensar na segunda.'],['Medo de vender','Ela jurava que não levava jeito para vender.'],['Quase desistir','Eu ouvi \"não\" muitas vezes antes do primeiro \"sim\". Foi isso que mudou.'],['Curiosidade','A pergunta de 5 segundos que faz a cliente decidir sem você pressionar.'],['Autoridade em beleza','Sua maquiagem derrete em duas horas? O erro está antes da base.']]),
+   p('Esses ganchos são modelos. Sempre usamos a história real da consultora e nunca prometemos ganhos, só mostramos o motivo e a virada dela.'),
+   h4('Onde usar'),
+   ul(['Reel 01: as histórias das consultoras começam pelo motivo que as levou a começar','Reels de teste: cada vídeo abre com um erro comum ou uma dúvida real','Carrossel: a capa já traz a curiosidade, e a resposta vem nos slides','Stories: um convite que começa pela história, não pelo aviso'])]],
+ ['05','Como vamos aproveitar seus projetos','Cada projeto vira fonte de conteúdo e autoridade.',()=>[
+   tbl(['Projeto','Aproveitamento estratégico'],[['Café com a Dire','Dicas de vendas, liderança e acompanhamento das consultoras'],['Entre Mulheres Decididas','Empreendedorismo, histórias reais, comunidade e apresentação da oportunidade Mary Kay'],['Reunião de unidade','Bastidores, treinamentos e desenvolvimento do time'],['Lives quinzenais','Temas já definidos, ensinamentos e melhores momentos'],['Estudo de Provérbios','Divulgação antecipada e conexão com a comunidade, respeitando o propósito espiritual']]),
+   p('Esses projetos não devem ter visibilidade só no dia em que acontecem.'),
+   h4('Exemplo: tema "insegurança na hora de começar a vender"'),
+   ul(['Antes do encontro: convite natural nos Stories','Durante o encontro: experiências e ensinamentos','Depois do encontro: um Reel com um dos melhores momentos','Durante a semana: um carrossel com dicas práticas sobre o assunto','Reel de teste: um ensinamento reaproveitado para alcançar novas mulheres']),
+   p('Um único tema gera várias oportunidades de comunicação, dentro das entregas semanais. Faremos o mesmo com os temas das lives que você já definiu.')]],
+ ['06','Manter ou arquivar os registros?','Minha recomendação sobre os encontros e lives.',()=>[
+   p('Importa preservar os registros relevantes no perfil. Quando uma nova mulher conhecer seu trabalho, ela precisa encontrar evidências do que você comunica: se falamos de liderança, mostramos liderança; de acompanhamento, mostramos suas consultoras; de comunidade, mostramos que ela existe.'),
+   ul(['Não arquivar encontros e lives automaticamente','Avaliar quais conteúdos fortalecem seu posicionamento','Usar capas específicas para cada projeto e organizar os principais registros nos destaques']),
+   p('Mais importante do que um feed perfeitamente organizado é um perfil que transmita verdade, autoridade e confiança.')]],
+ ['07','Stories naturais e publicações pessoais','Sua espontaneidade é um ponto forte.',()=>[
+   p('A conexão que você gerou com publicações pessoais e experiências compartilhadas é valiosa, e vamos explorá-la ainda mais. Você continua publicando naturalmente:'),
+   chips(['Fotos pessoais e momentos em família','Bastidores da rotina','Produtos que você usa','Experiências e testemunhos','Momentos com suas consultoras','Reflexões e aprendizados','Convites para seus encontros']),
+   p('Nada disso precisa de arte ou roteiro elaborado. Eu ofereço o direcionamento estratégico e você mantém sua liberdade. Quando houver uma campanha ou ação comercial específica, avaliamos uma sequência estratégica de Stories.')]],
+ ['08','Nova organização do calendário semanal','Uma distribuição nova para testar.',()=>[
+   p('Antes, concentrávamos tudo em segunda, terça e quarta. Como segunda e terça já terão momentos importantes de comunicação, aproveitamos os demais dias para distribuir as publicações e dar continuidade aos assuntos dos encontros.'),
+   weekCal(),
+   p('Stories naturais e publicações pessoais podem acontecer em qualquer dia. É um teste inicial: acompanhamos os resultados e ajustamos dias, horários e formatos sempre que necessário.')]],
+ ['09','Sugestão de conteúdos para dezembro','Natal, confraternizações e Ano Novo.',()=>[
+   tbl(['Semana','Reel 01','Carrossel','Reel 02'],[['1','Conhecendo uma consultora do time','Dicas para uma maquiagem duradoura','Uma dica prática de vendas'],['2','História e aprendizado de uma consultora','Sugestões de presentes de Natal','Como ajudar uma cliente a escolher um presente'],['3','Bastidores do acompanhamento do time','Dicas para as vendas de fim de ano','Tutorial de maquiagem para o Natal'],['4','Conquistas reais das consultoras','Aprendizados para empreender em 2027','Tutorial de maquiagem para o Ano Novo']]),
+   p('É uma sugestão inicial para visualizarmos a nova linha. Os temas se ajustam aos seus encontros, lives, produtos disponíveis e campanhas comerciais.')]],
+ ['10','Planejamento mensal antecipado','Mais antecedência e menos correria.',()=>[
+   p('Enquanto executamos um mês, já preparamos o próximo:'),
+   ol(['Alinhamento dos temas, projetos e campanhas do próximo mês','Desenvolvimento e aprovação do planejamento','Gravação dos conteúdos','Edição dos vídeos, criação dos carrosséis, capas e legendas','Aprovação final e organização das publicações','Acompanhamento dos resultados e ajustes']),
+   h4('Organização das gravações'),
+   tbl(['Gravação mensal','Gravação quinzenal'],[['Um dia reservado no mês','Um momento a cada 15 dias'],['Até 8 Reels','Até 4 Reels por encontro']]),
+   p('A quantidade pode ser menor conforme o aproveitamento dos encontros, colaborações e materiais existentes. Os Reels de teste não entram nessa demanda de gravação.'),
+   p('Queremos conteúdos antecipados, aprovados e prontos, com alguns espaços flexíveis para aproveitar acontecimentos do mês. Dezembro é nosso mês de transição: implementamos as mudanças e, ao mesmo tempo, preparamos janeiro.')]],
+ ['11','O que precisamos alinhar','Para colocar a estratégia em prática.',()=>[
+   ul(['Datas de início ou retomada dos projetos','Temas do Café com a Dire e do Entre Mulheres Decididas','Consultoras disponíveis para participar dos conteúdos','Produtos e campanhas comerciais que você quer destacar','Melhor frequência para as gravações','Organização do estudo de Provérbios em janeiro']),
+   p('Também será importante enviar os registros dos encontros, para aproveitarmos os melhores momentos. A produção diária do estudo de Provérbios e a administração das comunidades, se você quiser delegar, alinhamos à parte.')]],
+ ['12','Acompanhamento e evolução','Como vamos medir se está funcionando.',()=>[
+   p('Olharemos além de visualizações e curtidas:'),
+   chips(['Novos seguidores','Visitas ao perfil','Interesse pelos produtos','Participação nos encontros','Oportunidades de recrutamento']),
+   p('Seu retorno sobre vendas e novas consultoras também será importante. A estratégia não será engessada: testamos, analisamos e ajustamos conforme o que funcionar melhor para seu público e seu negócio.')]]
+];
+
+SECTIONS.forEach((x,i)=>{x[0]=String(i+1).padStart(2,'0');});
+let isAdmin=false,db=null,ap=null,fd=null,open=new Set(['01']);
+const getFd=()=>fd||Object.assign({a1:false,a2:false,a3:false,a4:false,a5:false,grav:'',obs:''},ap||{});
+const app=document.getElementById('app');
+
+function section(s){
+  const d=el('details',{class:'sec'},el('summary',null,el('div',{class:'sn'},s[0]),el('div',{class:'st'},el('b',null,s[1]),el('span',null,s[2]))),el('div',{class:'sb'},s[3]()));
+  if(open.has(s[0]))d.open=true;
+  d.addEventListener('toggle',()=>{d.open?open.add(s[0]):open.delete(s[0]);syncBtn();});
+  return d;
+}
+function resp(){
+  const L=['Nova distribuição dos formatos','Stories naturais no lugar da sequência semanal','Teste dos novos dias de publicação','Aproveitamento dos encontros e lives','Planejamento mensal antecipado'];
+  const G={mensal:'Mensal',quinzenal:'Quinzenal',depende:'Conforme a disponibilidade'};
+  const box=el('div',{class:'final',style:'margin-bottom:14px;background:var(--rose-soft)'},el('h3',null,'Respostas da Kelley'),el('p',{style:'margin:0 0 8px;font-size:13px;color:var(--muted)'},'Só você vê este bloco.'));
+  if(!ap||!ap.at){box.append(el('p',{style:'margin:0'},'Ela ainda não enviou respostas.'));return box;}
+  box.append(el('p',{style:'margin:0 0 8px;font-size:13px'},'Enviado em '+new Date(ap.at).toLocaleString('pt-BR')));
+  L.forEach((l,i)=>box.append(el('div',{class:'ck'},ap['a'+(i+1)]?'✔ ':'○ ',el('span',null,l))));
+  box.append(el('p',{style:'margin:10px 0 2px;font-size:14px'},'Gravação: '+(G[ap.grav]||'não escolheu')));
+  box.append(el('p',{style:'margin:0;font-size:14px;white-space:pre-wrap'},'Observações: '+(ap.obs||'nenhuma')));
+  return box;
+}
+function final(){
+  const f=getFd(),can=true;
+  const ck=(k,l)=>el('label',{class:'ck'},el('input',{type:'checkbox',checked:!!f[k],disabled:!can,onchange:e=>{fd={...getFd(),[k]:e.target.checked};}}),l);
+  const rd=(v,l)=>el('label',{class:'ck'},el('input',{type:'radio',name:'grav',checked:f.grav===v,disabled:!can,onchange:()=>{fd={...getFd(),grav:v};}}),l);
+  const ta=el('textarea',{rows:'4',maxlength:'1000',placeholder:'Espaço para alinharmos possíveis ajustes antes de iniciarmos',disabled:!can,oninput:e=>{fd={...getFd(),obs:e.target.value};}});ta.value=f.obs||'';
+  const msg=el('div',{role:'status'});
+  return el('div',{class:'final'},
+    el('h3',null,'Aprovação do novo planejamento'),
+    !can?el('div',{class:'warn',style:'margin:8px 0'},'Entre com a sua conta para responder.'):null,
+    ck('a1','Aprovo a nova distribuição dos formatos de conteúdo'),
+    ck('a2','Aprovo a substituição da sequência semanal de Stories pelo direcionamento natural'),
+    ck('a3','Aprovo o teste da nova distribuição dos dias de publicação'),
+    ck('a4','Aprovo o aproveitamento estratégico dos encontros e lives'),
+    ck('a5','Aprovo o planejamento mensal antecipado'),
+    el('h4',{style:'margin:14px 0 2px;font-size:14px'},'Minha preferência de gravação'),
+    rd('mensal','Mensal'),rd('quinzenal','Quinzenal'),rd('depende','Definir conforme minha disponibilidade'),
+    el('h4',{style:'margin:14px 0 6px;font-size:14px'},'Sugestões ou observações'),ta,
+    el('div',{style:'margin-top:12px'},el('button',{class:'p',onclick:()=>{
+      const g=getFd(),L=['Nova distribuição dos formatos','Stories naturais no lugar da sequência semanal','Teste dos novos dias de publicação','Aproveitamento dos encontros e lives','Planejamento mensal antecipado'];
+      const G={mensal:'Mensal',quinzenal:'Quinzenal',depende:'Conforme minha disponibilidade'};
+      const t='Olá, Ianka! Minhas respostas sobre a nova fase:\n\n'+L.map((l,i)=>(g['a'+(i+1)]?'✅ ':'⬜ ')+l).join('\n')+'\n\nGravação: '+(G[g.grav]||'ainda não escolhi')+'\nObservações: '+(g.obs||'nenhuma');
+      window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank','noopener');
+      msg.className='note';msg.textContent='Abrimos o WhatsApp com as suas respostas. É só escolher a Ianka e enviar.';}},'Enviar pelo WhatsApp')),
+    msg,
+    null);
+}
+function render(){
+  app.replaceChildren(...SECTIONS.map(section));
+  document.getElementById('fin').replaceChildren(...[isAdmin?resp():null,final()].filter(Boolean));
+  syncBtn();
+}
+const tg=document.getElementById('tg');
+function syncBtn(){tg.textContent=open.size>=SECTIONS.length?'Fechar tudo':'Abrir tudo';}
+tg.addEventListener('click',()=>{if(open.size>=SECTIONS.length)open=new Set();else open=new Set(SECTIONS.map(s=>s[0]));
+  document.querySelectorAll('details.sec').forEach((d,i)=>{d.open=open.has(SECTIONS[i][0]);});syncBtn();});
+render();
+
+</script>
+</body></html>
