@@ -1,0 +1,174 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ianka Assessora Digital//Kelley Dezembro//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Conteúdos de dezembro · Kelley
+BEGIN:VEVENT
+UID:c8@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Teste 01 · Se tornar consultora e ganhar a bolsa
+DESCRIPTION:Gancho: Quer uma renda extra e só tem R$ 1.000? Dá para começar.\nChamada: Comente EU QUERO e eu te explico como começar.
+END:VEVENT
+BEGIN:VEVENT
+UID:c9@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Teste 02 · Convite para a aula de maquiagem do dia 12
+DESCRIPTION:Gancho: Sua maquiagem não dura? No sábado eu te ensino ao vivo.\nChamada: Comente MAQUIAGEM e eu te mando o link da aula.
+END:VEVENT
+BEGIN:VEVENT
+UID:c11@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Reel 02 · Uma dica prática de vendas
+DESCRIPTION:Gancho: Cliente disse “vou pensar”? Não insista. Pergunte isso.\nChamada: Comente VENDER e eu te mando mais dicas no direct.
+END:VEVENT
+BEGIN:VEVENT
+UID:c14@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Reel 02 · Opções de presente de Natal
+DESCRIPTION:Gancho: O Natal está chegando e você ainda não sabe o que dar?\nChamada: Comente PRESENTE e eu te ajudo a escolher.
+END:VEVENT
+BEGIN:VEVENT
+UID:c15@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Teste 01 · Renda extra sem começar do zero
+DESCRIPTION:Gancho: Você trabalha o mês inteiro e ainda fecha no aperto?\nChamada: Comente RENDA e eu te explico como começar.
+END:VEVENT
+BEGIN:VEVENT
+UID:c16@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Reel 01 · O motivo que fez uma consultora entrar
+DESCRIPTION:Gancho: Ela só queria mais tempo com o filho.\nChamada: Comente EU QUERO e eu te conto como começar.
+END:VEVENT
+BEGIN:VEVENT
+UID:c17@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Carrossel · Como escolher um presente de Natal pelo estilo dela
+DESCRIPTION:Gancho: Não sabe o que dar de presente? Descubra o estilo dela.\nChamada: Comente PRESENTE e eu te ajudo a escolher.
+END:VEVENT
+BEGIN:VEVENT
+UID:c18@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Reel 02 · Uma dica prática de vendas
+DESCRIPTION:Gancho: A cliente pediu o preço e sumiu? Faça isso.\nChamada: Comente VENDER e eu te mando mais dicas no direct.
+END:VEVENT
+BEGIN:VEVENT
+UID:c19@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Teste 02 · Maquiagem que derrete
+DESCRIPTION:Gancho: Sua maquiagem derrete em duas horas? O erro está antes da base.\nChamada: Salve para repetir em casa.
+END:VEVENT
+BEGIN:VEVENT
+UID:c21@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Reel 02 · Tutorial de maquiagem para o Natal
+DESCRIPTION:Gancho: Maquiagem de Natal que dura da ceia até a madrugada.\nChamada: Comente NATAL e eu te mostro os produtos.
+END:VEVENT
+BEGIN:VEVENT
+UID:c22@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Teste 01 · Uma segunda fonte de renda
+DESCRIPTION:Gancho: Seu salário sozinho não deveria ser o seu único plano.\nChamada: Comente RENDA e eu te explico como começar.
+END:VEVENT
+BEGIN:VEVENT
+UID:c23@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Reel 01 · Bastidores do acompanhamento do time
+DESCRIPTION:Gancho: O que eu faço quando uma consultora trava no começo?\nChamada: Comente EU QUERO se você quer começar com acompanhamento.
+END:VEVENT
+BEGIN:VEVENT
+UID:c24@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Carrossel · Vendas de fim de ano: o que fazer nos últimos dias
+DESCRIPTION:Gancho: Dezembro está acabando. Você já falou com todas as pessoas que podem comprar?\nChamada: Comente VENDAS e eu te mando um modelo de mensagem.
+END:VEVENT
+BEGIN:VEVENT
+UID:c26@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Teste 02 · Escolher o tom de batom
+DESCRIPTION:Gancho: Você compra batom e nunca usa? O erro pode estar no tom.\nChamada: Salve para escolher o seu.
+END:VEVENT
+BEGIN:VEVENT
+UID:c28@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Teste 01 · Ninguém começa sabendo vender
+DESCRIPTION:Gancho: Ninguém começa sabendo vender. Eu também não sabia.\nChamada: Comente VENDER e eu te mando mais dicas no direct.
+END:VEVENT
+BEGIN:VEVENT
+UID:c29@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Reel 02 · Tutorial de maquiagem para o Ano Novo
+DESCRIPTION:Gancho: Maquiagem de Ano Novo que aguenta a virada inteira.\nChamada: Comente ANO NOVO e eu te mostro os produtos.
+END:VEVENT
+BEGIN:VEVENT
+UID:c30@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Reel 01 · Conquistas reais das consultoras
+DESCRIPTION:Gancho: Ela quase desistiu na primeira semana.\nChamada: Comente 2027 e eu te conto como começar.
+END:VEVENT
+BEGIN:VEVENT
+UID:c31@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Carrossel · Aprendizados para empreender em 2027
+DESCRIPTION:Gancho: O que eu faria diferente se começasse 2027 do zero.\nChamada: Comente 2027 e eu te mostro como começar.
+END:VEVENT
+BEGIN:VEVENT
+UID:aula@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Aula de maquiagem da Kelley
+DESCRIPTION:Aula ao vivo. Horário e link a confirmar.
+END:VEVENT
+BEGIN:VEVENT
+UID:stories15@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART:20261215T191600
+DTEND:20261215T194600
+SUMMARY:Stories do Entre Mulheres Decididas
+DESCRIPTION:Divulgação do encontro.
+END:VEVENT
+BEGIN:VEVENT
+UID:natal@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Natal · só stories pessoais
+DESCRIPTION:Sem conteúdo de venda.
+END:VEVENT
+END:VCALENDAR
