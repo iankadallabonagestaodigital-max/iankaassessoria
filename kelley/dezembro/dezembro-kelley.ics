@@ -20,6 +20,14 @@ SUMMARY:Reel 02 · Convite para a aula de maquiagem do dia 12
 DESCRIPTION:Gancho: Sua maquiagem não dura? No sábado eu te ensino ao vivo.\nChamada: Comente MAQUIAGEM e eu te mando o link da aula.
 END:VEVENT
 BEGIN:VEVENT
+UID:c10@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:BNI · Como foi o BNI
+DESCRIPTION:Gancho: O que acontece dentro de uma reunião do BNI?\nChamada: Comente BNI e eu te conto como funciona.
+END:VEVENT
+BEGIN:VEVENT
 UID:c11@kelley-dez-2026
 DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261211
@@ -56,8 +64,8 @@ UID:c17@kelley-dez-2026
 DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:Carrossel · Como escolher um presente de Natal pelo estilo dela
-DESCRIPTION:Gancho: Não sabe o que dar de presente? Descubra o estilo dela.\nChamada: Comente PRESENTE e eu te ajudo a escolher.
+SUMMARY:BNI · Como foi o BNI
+DESCRIPTION:Gancho: Quem você conhece muda o seu negócio. Veja quem eu conheci hoje.\nChamada: Comente BNI e eu te conto como funciona.
 END:VEVENT
 BEGIN:VEVENT
 UID:c18@kelley-dez-2026
@@ -72,7 +80,7 @@ UID:c19@kelley-dez-2026
 DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:Teste 02 · Maquiagem que derrete
+SUMMARY:Teste · Maquiagem que derrete
 DESCRIPTION:Gancho: Sua maquiagem derrete em duas horas? O erro está antes da base.\nChamada: Salve para repetir em casa.
 END:VEVENT
 BEGIN:VEVENT
@@ -88,7 +96,7 @@ UID:c22@kelley-dez-2026
 DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:Teste 01 · Uma segunda fonte de renda
+SUMMARY:Teste · Uma segunda fonte de renda
 DESCRIPTION:Gancho: Seu salário sozinho não deveria ser o seu único plano.\nChamada: Comente RENDA e eu te explico como começar.
 END:VEVENT
 BEGIN:VEVENT
@@ -96,7 +104,7 @@ UID:c23@kelley-dez-2026
 DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:Teste 01 · Renda extra sem começar do zero
+SUMMARY:Teste · Renda extra sem começar do zero
 DESCRIPTION:Gancho: Você trabalha o mês inteiro e ainda fecha no aperto?\nChamada: Comente RENDA e eu te explico como começar.
 END:VEVENT
 BEGIN:VEVENT
@@ -104,15 +112,15 @@ UID:c24@kelley-dez-2026
 DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:Carrossel · Vendas de fim de ano: o que fazer nos últimos dias
-DESCRIPTION:Gancho: Dezembro está acabando. Você já falou com todas as pessoas que podem comprar?\nChamada: Comente VENDAS e eu te mando um modelo de mensagem.
+SUMMARY:BNI · Como foi o BNI
+DESCRIPTION:Gancho: Último BNI antes do Natal: o que rolou na reunião.\nChamada: Comente BNI e eu te conto como funciona.
 END:VEVENT
 BEGIN:VEVENT
 UID:c26@kelley-dez-2026
 DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:Teste 02 · Escolher o tom de batom
+SUMMARY:Teste · Escolher o tom de batom
 DESCRIPTION:Gancho: Você compra batom e nunca usa? O erro pode estar no tom.\nChamada: Salve para escolher o seu.
 END:VEVENT
 BEGIN:VEVENT
@@ -120,7 +128,7 @@ UID:c28@kelley-dez-2026
 DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:Teste 01 · Ninguém começa sabendo vender
+SUMMARY:Teste · Ninguém começa sabendo vender
 DESCRIPTION:Gancho: Ninguém começa sabendo vender. Eu também não sabia.\nChamada: Comente VENDER e eu te mando mais dicas no direct.
 END:VEVENT
 BEGIN:VEVENT
@@ -144,8 +152,64 @@ UID:c31@kelley-dez-2026
 DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Carrossel · Aprendizados para empreender em 2027
-DESCRIPTION:Gancho: O que eu faria diferente se começasse 2027 do zero.\nChamada: Comente 2027 e eu te mostro como começar.
+SUMMARY:BNI · Como foi o BNI
+DESCRIPTION:Gancho: Último BNI do ano: o que levei de 2026.\nChamada: Comente BNI e eu te conto como funciona.
+END:VEVENT
+BEGIN:VEVENT
+UID:x10@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Stories · Stories naturais do BNI
+DESCRIPTION:Sequência de stories naturais.
+END:VEVENT
+BEGIN:VEVENT
+UID:x11@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Stories · Stories de divulgação do Entre Mulheres Decididas
+DESCRIPTION:Sequência de stories naturais.
+END:VEVENT
+BEGIN:VEVENT
+UID:x13@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Stories · Stories de divulgação do Entre Mulheres Decididas
+DESCRIPTION:Sequência de stories naturais.
+END:VEVENT
+BEGIN:VEVENT
+UID:x14@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Stories · Stories de divulgação do Entre Mulheres Decididas
+DESCRIPTION:Sequência de stories naturais.
+END:VEVENT
+BEGIN:VEVENT
+UID:x17@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Stories · Stories naturais do BNI
+DESCRIPTION:Sequência de stories naturais.
+END:VEVENT
+BEGIN:VEVENT
+UID:x24@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Stories · Stories naturais do BNI
+DESCRIPTION:Sequência de stories naturais.
+END:VEVENT
+BEGIN:VEVENT
+UID:x31@kelley-dez-2026
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Stories · Stories naturais do BNI
+DESCRIPTION:Sequência de stories naturais.
 END:VEVENT
 BEGIN:VEVENT
 UID:aula@kelley-dez-2026
