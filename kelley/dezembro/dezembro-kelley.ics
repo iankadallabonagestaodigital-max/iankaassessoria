@@ -40,8 +40,8 @@ UID:c15@kelley-dez-2026
 DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Teste 01 · Renda extra sem começar do zero
-DESCRIPTION:Gancho: Você trabalha o mês inteiro e ainda fecha no aperto?\nChamada: Comente RENDA e eu te explico como começar.
+SUMMARY:Reel 01 · O dia a dia de uma diretora com o time
+DESCRIPTION:Gancho: Você tem medo de começar sozinha? Veja como é o meu dia acompanhando o meu time.\nChamada: Comente EU QUERO e eu te conto como funciona o acompanhamento.
 END:VEVENT
 BEGIN:VEVENT
 UID:c16@kelley-dez-2026
@@ -96,8 +96,8 @@ UID:c23@kelley-dez-2026
 DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:Reel 01 · Bastidores do acompanhamento do time
-DESCRIPTION:Gancho: O que eu faço quando uma consultora trava no começo?\nChamada: Comente EU QUERO se você quer começar com acompanhamento.
+SUMMARY:Teste 01 · Renda extra sem começar do zero
+DESCRIPTION:Gancho: Você trabalha o mês inteiro e ainda fecha no aperto?\nChamada: Comente RENDA e eu te explico como começar.
 END:VEVENT
 BEGIN:VEVENT
 UID:c24@kelley-dez-2026
