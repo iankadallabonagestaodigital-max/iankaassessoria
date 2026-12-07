@@ -8,7 +8,7 @@ UID:c8@kelley-dez-2026
 DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:Teste 01 · Se tornar consultora e ganhar a bolsa
+SUMMARY:Reel 01 · Se tornar consultora e ganhar a bolsa
 DESCRIPTION:Gancho: Quer uma renda extra e só tem R$ 1.000? Dá para começar.\nChamada: Comente EU QUERO e eu te explico como começar.
 END:VEVENT
 BEGIN:VEVENT
@@ -16,7 +16,7 @@ UID:c9@kelley-dez-2026
 DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:Teste 02 · Convite para a aula de maquiagem do dia 12
+SUMMARY:Reel 02 · Convite para a aula de maquiagem do dia 12
 DESCRIPTION:Gancho: Sua maquiagem não dura? No sábado eu te ensino ao vivo.\nChamada: Comente MAQUIAGEM e eu te mando o link da aula.
 END:VEVENT
 BEGIN:VEVENT
